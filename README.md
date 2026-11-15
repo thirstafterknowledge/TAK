@@ -1,6 +1,10 @@
 Jump into the pool of knowledge discourse.
 Reading that is complex. Behind that proposition, everything is as simple as that!
 
+HISTORY:
+
+Throwing in your face a kachada paper with blunt statements. What happens next? We'll try to figure out whether it is one that is qualified to entrench itself in us or not. What if we see through that in a philosophical sense and lens? The way of understanding differs with what medium we're utilising to view that paper. Now come up with a better historical version of Nehru on a broader base. Himalayan blunders or hefty thunders?!
+
 CRACKERS:
 
 In the first place, do we need a cracker to explode? Let's take the cracker and confirm the material medium with affirmative checks and balances to find the veracity of the impact. The immediate effect is all about the three physical properties of energy. Whereas the lasting feel is joyful and memorable moments. It is the same and even applicable to an idea in place of crackers. An idea requires a longer waiting period than a cracker fuse to explode. Ignite the fuse and step away. Safest option.
