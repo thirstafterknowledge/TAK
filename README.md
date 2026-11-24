@@ -1,6 +1,10 @@
 Jump into the pool of knowledge discourse.
 Reading that is complex. Behind that proposition, everything is as simple as that!
 
+PROCESS:
+
+This or that! Based on what? It looks deep down with the framework of benchmarks or standards. Who wins or loses... After all, we bother with the facts from comparison. Do we need an external entity to draw a conclusion to find the winner? Did anyone measure the qualitative process to ensure the win? Process becomes a mirage to losers, and success boils down to the name called hard work to audiences.
+
 HISTORY:
 
 Throwing in your face a kachada paper with blunt statements. What happens next? We'll try to figure out whether it is one that is qualified to entrench itself in us or not. What if we see through that in a philosophical sense and lens? The way of understanding differs with what medium we're utilising to view that paper. Now come up with a better historical version of Nehru on a broader base. Himalayan blunders or hefty thunders?!
