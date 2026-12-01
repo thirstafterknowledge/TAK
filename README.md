@@ -1,6 +1,10 @@
 Jump into the pool of knowledge discourse.
 Reading that is complex. Behind that proposition, everything is as simple as that!
 
+LIQUIDS:
+
+Water has the immense potential to decimate the obstacles in its way, but the molecular bond of the water is loosely packed intrinsically. Solids are not impossible structures to break just because of being relatively dense compared to liquids. The spectre of 'Jal Shakti' is unimaginable when physics meets philosophy.
+
 PROCESS:
 
 This or that! Based on what? It looks deep down with the framework of benchmarks or standards. Who wins or loses... After all, we bother with the facts from comparison. Do we need an external entity to draw a conclusion to find the winner? Did anyone measure the qualitative process to ensure the win? Process becomes a mirage to losers, and success boils down to the name called hard work to audiences.
