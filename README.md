@@ -1,6 +1,10 @@
 Jump into the pool of knowledge discourse.
 Reading that is complex. Behind that proposition, everything is as simple as that!
 
+PANIC BUTTON:
+
+When will I publish the results? It's now like a panic button if I have to press that to build pressure. What if I say that I have the panic button itself in the first place? So, the panic which is being created in you is not about when I'm going to press it. Whereas, it is just a matter of understanding the modus operandi of a panic button. Putin plays with it well in advance, with the idea, not the actual reality.
+
 LIQUIDS:
 
 Water has the immense potential to decimate the obstacles in its way, but the molecular bond of the water is loosely packed intrinsically. Solids are not impossible structures to break just because of being relatively dense compared to liquids. The spectre of 'Jal Shakti' is unimaginable when physics meets philosophy.
