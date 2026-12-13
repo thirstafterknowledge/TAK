@@ -1,6 +1,10 @@
 Jump into the pool of knowledge discourse.
 Reading that is complex. Behind that proposition, everything is as simple as that!
 
+INKED PEN:
+
+Hands-on experience! When does an idea die before getting into reality?! Take out an ink pen and use it for utility in an appropriate way. What if the ink is never imprinted into the paper format? An 11th-hour demand for a pen will not actualise into reality. Concurrence with time and space remains as significant as being brainy.
+
 PANIC BUTTON:
 
 When will I publish the results? It's now like a panic button if I have to press that to build pressure. What if I say that I have the panic button itself in the first place? So, the panic which is being created in you is not about when I'm going to press it. Whereas, it is just a matter of understanding the modus operandi of a panic button. Putin plays with it well in advance, with the idea, not the actual reality.
