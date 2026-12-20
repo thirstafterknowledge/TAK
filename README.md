@@ -1,6 +1,10 @@
 Jump into the pool of knowledge discourse.
 Reading that is complex. Behind that proposition, everything is as simple as that!
 
+SOUL CONNECT:
+
+Are you seeing the things around you with the same perception?! If you tell me no, then dive into the world of metaphor. How do you relate two unrelated entities and find the common ground to fix a covalent bond between the entities? It's the connective soul factor behind the entities, which is being braided with each other. Next time, envision for yourself the soul factor behind the entities and not the face value.
+
 INKED PEN:
 
 Hands-on experience! When does an idea die before getting into reality?! Take out an ink pen and use it for utility in an appropriate way. What if the ink is never imprinted into the paper format? An 11th-hour demand for a pen will not actualise into reality. Concurrence with time and space remains as significant as being brainy.
