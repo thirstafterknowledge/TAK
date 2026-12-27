@@ -1,6 +1,10 @@
 Jump into the pool of knowledge discourse.
 Reading that is complex. Behind that proposition, everything is as simple as that!
 
+CERTAIN UNCERTAINTIES:
+
+This time, it is not in accordance with philosophy, but the pragmatic one which everyone encounters in their life. What is that?! To give a shape of certainty in the fora of uncertainties. How can one put a roadmap to this? Normally, patterns would help in restructuring the entirety of uncertainties. What if there's no pattern—a simple, messy, inevitable outcome?
+
 SOUL CONNECT:
 
 Are you seeing the things around you with the same perception?! If you tell me no, then dive into the world of metaphor. How do you relate two unrelated entities and find the common ground to fix a covalent bond between the entities? It's the connective soul factor behind the entities, which is being braided with each other. Next time, envision for yourself the soul factor behind the entities and not the face value.
